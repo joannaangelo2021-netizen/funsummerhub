@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <title>Fun Summer Hub</title>
+    <style>
+        body 
+               font-family: Arial,
+sans-serif;
+            max-width:800px;
+            margin: auto: 
+            padding :20px;
+            backround-colour:#fff8e7;
+      )
+      h1  (
+          colour:#ff7b00;
+      )
+      .idea (
+          backround: white;
+          padding: 10px;
+          margin: 10px 0;
+          border-radius: 8px;
+          box-shadow: 0 2px 5px
+rgba(0,0,0,0,1);
+        )
+     </style>
+</head>
+<body>
+   <h1> Fun Summer Hub </h1>
+   <p>
+     Discover fun things to do with your friends during summer in greece! Share ideas and get inspired.
+   </p>
+   <div class="idea">
+        Beach volleyball
+   </div>
+   <div>
+     <div class="idea">
+          Sunset picnic
+     </div>
+     <div> class="idea">
+           Water balloon fight
+     </div>
+     <div> class="idea"
+           Bike ride by the sea
+     </div>
+</body>
+</html>  
